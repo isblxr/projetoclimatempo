@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clima da Cidade</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🌤️ Consulta de Clima</h1>
+
+    <input
+      type="text"
+      id="cidade"
+      placeholder="Digite sua cidade"
+    >
+
+    <button onclick="buscarClima()">
+      Verificar
+    </button>
+
+    <div id="resultado">
+
+     <h2 id="nomeCidade"></h2>
+
+      <p id="temperatura"></p>
+
+      <p id="sensacao"></p>
+
+      <p id="minima"></p>
+
+      <p id="maxima"></p>
+
+      <p id="descricao"></p>
+
+      <img id="imagemClima" src="">
+
+    </div>
+
+    <div class="grafico-container">
+      <canvas id="graficoTemperatura"></canvas>
+    </div>
+
+  </div>
+
+  <script src="clima.js"></script>
+</body>
+</html>

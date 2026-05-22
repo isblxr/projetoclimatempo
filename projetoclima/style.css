@@ -1,0 +1,115 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background-image: 
+  linear-gradient(rgba(0,0,0,0.8),
+  rgba(0,0,0,0.5)),
+  url("imagemclima.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-position: top;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container{
+  width: 100%;
+  max-width: 500px;
+
+  background-color: rgba(255,255,255,0.95);
+
+  padding: 35px;
+
+  border-radius: 25px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+  margin-bottom: 25px;
+  color: #1d3557;
+}
+
+input{
+  width: 100%;
+
+  padding: 14px;
+
+  border-radius: 12px;
+
+  border: 2px solid #4facfe;
+
+  outline: none;
+
+  margin-bottom: 15px;
+
+  font-size: 16px;
+}
+
+button{
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background-color: #0984e3;
+
+  color: white;
+
+  font-size: 17px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover{
+  background-color: #0767b3;
+  transform: scale(1.02);
+}
+
+#resultado{
+  margin-top: 25px;
+}
+
+#resultado p{
+  margin-top: 10px;
+
+  font-size: 18px;
+
+  color: #2d3436;
+}
+
+#nomeCidade{
+  color: #1d3557;
+  margin-bottom: 10px;
+}
+
+img{
+  width: 140px;
+  margin-top: 20px;
+}
+
+.grafico-container{
+  margin-top: 30px;
+}
+
+canvas{
+  width: 100% !important;
+  height: 300px !important;
+}
